@@ -47,7 +47,7 @@
 
     "tray": {
         "icon-size": 15,
-        "spacing": 20,
+        "spacing": 25,
     },
 
     "clock": {
