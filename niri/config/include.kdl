@@ -4,8 +4,6 @@ include "cursor.kdl"
 
 include "preload.kdl"
 
-include "recent-windows.kdl"
-
 include "overview.kdl"
 
 include "switch-events.kdl"
@@ -24,6 +22,7 @@ include "input/include.kdl"
 
 include "layout/include.kdl"
 
+// include "recent-windows.kdl"
 
 
 

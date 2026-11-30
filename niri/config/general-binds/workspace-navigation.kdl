@@ -3,6 +3,7 @@ binds {
     Mod+J { focus-window-or-workspace-down; }
     Mod+K { focus-window-or-workspace-up; }
     Mod+L { focus-column-right; }
+    Mod+Tab { focus-workspace-previous; }
 
     Mod+Home { focus-column-first; }
     Mod+End  { focus-column-last; }
