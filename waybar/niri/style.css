@@ -71,7 +71,7 @@ box.modules-left {
 	
 }
 
-#custom-menu:hover {
+box:hover > #custom-menu {
 	transition-duration: 0.3s;
 	text-shadow: 1px 1px 2px @borders;
 	color: @theme_selected_bg_color;
@@ -91,7 +91,7 @@ box.modules-left {
 	letter-spacing: -1px;
 }
 
-#custom-updates:hover {
+box:hover > #custom-updates {
 	transition-duration: 0.3s;
 	text-shadow: 1px 1px 2px @borders;
 	color: @theme_selected_bg_color;
