@@ -17,7 +17,7 @@ recent-windows {
     }
 
     binds {
-        Mod+Tab         { next-window scope="workspace"; }
-        Mod+Shift+Tab   { previous-window scope="workspace"; }
+        // Mod+Tab         { next-window scope="workspace"; }
+        // Mod+Shift+Tab   { previous-window scope="workspace"; }
     }
 }

@@ -22,7 +22,7 @@ include "input/include.kdl"
 
 include "layout/include.kdl"
 
-// include "recent-windows.kdl"
+include "recent-windows.kdl"
 
 
 
