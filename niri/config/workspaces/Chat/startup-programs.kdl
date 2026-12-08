@@ -13,5 +13,14 @@ window-rule {
     open-focused false
     open-on-workspace "Chat"
 }
+
+window-rule {
+    match at-startup=true app-id="org.mozilla.Thunderbird"
+    open-maximized true
+    open-focused false
+    open-on-workspace "Chat"
+}
+
 spawn-at-startup "Telegram"
 spawn-at-startup "vesktop"
+spawn-at-startup "org.mozilla.Thunderbird"
