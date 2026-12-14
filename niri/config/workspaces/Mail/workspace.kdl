@@ -1,0 +1,4 @@
+workspace "Mail"
+
+include "binds.kdl"
+include "startup-programs.kdl"

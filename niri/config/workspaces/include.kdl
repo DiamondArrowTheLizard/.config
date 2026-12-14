@@ -4,6 +4,8 @@ include "Game/workspace.kdl"
 
 // include "Record/workspace.kdl"
 
+include "Mail/workspace.kdl"
+
 include "Chat/workspace.kdl"
 
 include "Files/workspace.kdl"

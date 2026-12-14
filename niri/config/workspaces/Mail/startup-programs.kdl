@@ -1,0 +1,9 @@
+
+window-rule {
+    match at-startup=true app-id="org.mozilla.Thunderbird"
+    open-maximized true
+    open-focused false
+    open-on-workspace "Mail"
+}
+
+spawn-sh-at-startup "thunderbird"

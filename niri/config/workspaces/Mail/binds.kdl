@@ -1,0 +1,5 @@
+
+binds {
+    Mod+M { focus-workspace "Mail"; }
+    Mod+Alt+M { move-column-to-workspace "Mail"; }
+}
